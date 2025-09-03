@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+
+
+
+
+.background {
+    background-image: url('images/representation-experience-utilisateur-conception-interface_23-2150169847.avif');
+  background-size: cover;
+  width: 100%;
+  height: 100vh;
+  position: relative;
+   opacity: 0.6;  
+ }
+h1 {
+    font-size: 5rem;
+color: white;
+    font-weight: bold;
+ 
+ 
+}
+h2 {
+   font-size: 3rem; 
+   font-style: italic;
+   color: #dc3545;
+
+}
+.text {
+   position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 1;
+  width: 100%;
+  text-shadow: 2px 2px 0 rgb(5, 5, 5);
+}
+h3 {
+color: #dc3545;
+    font-size: 1.5rem;
+}
+.nav-item>a {
+    color: #dc3545;
+}
+
+.icon-titre {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+   gap: 1rem;
+    margin: 1rem;
+}
+.card {
+    display: flex;
+    flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   border-radius: 30px 0;
+}
+ .carousel {
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+ }
+ .carousel-inner {
+    position: relative;
+    
+ }
+.carousel-card{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+ }
+ 
+  @media (max-width: 767.98px) {
+    .carousel-item {
+      min-height: 100vh;
+    }}
+ 

@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Webnova</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+    <!-- Bootstrap CSS v5.2.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous" />
+    <link rel="stylesheet" href="webnova.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <header>
+
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+
+                <a class="navbar-brand text-danger fw-bold" href="#"
+                    style="font-size: 2rem; font-style: italic;">WebNova</a>
+
+                <div class="navbar justify-content-end">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#Accueil">Accueil</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Services">Nos Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#Contact">
+                                    Contact
+                                </a>
+                            </li>
+
+                        </ul>
+                    </div>
+                    <form class="d-md-flex" role="search">
+                        <input class="d-none d-md-flex" role="search" type="search" placeholder="Search"
+                            aria-label="Search" />
+                        <button class="btn btn-outline-success d-none d-md-flex" type="submit">Search</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="Accueil">
+            <div class="text">
+                <h1>Créons votre présence en ligne</h1>
+                <h2>Sites modernes. Design responsive. Visibilité maximale.</h2>
+
+                <button type="button" class="btn btn-danger m-3" data-bs-toggle="modal" data-bs-target="#exampleModal"
+                    data-bs-whatever="@mdo ">Devis en ligne </button>
+            </div>
+            <div class="background"></div>
+            </div>
+        </section>
+        <section id="Services" class="mt-5">
+            <h2 class="text-center">Ce que nous proposons</h2>
+
+            <div class="row justify-content-center gap-5 pt-5">
+                <div class="card bg-danger p-3 col-12 col-md-6 col-sm-4" style="width: 18rem;">
+                    <img src="images/design.jpg" class="card-img-top" alt="..." style="border-radius: 30%; width: 70%;">
+                    <div class="card-body text-white">
+                        <div class="icon-titre">
+                            <h5 class="card-title">Design</h5>
+                            <i class="bi bi-pencil-fill text-white"></i>
+                        </div>
+                        <p class="card-text text-center">Nous créons des sites web modernes, performants et sur-mesure
+                            pour
+                            propulser votre image et booster votre visibilité en ligne</p>
+                    </div>
+                    <button type="button" class="btn btn-outline-light">En savoir plus</button>
+                </div>
+
+                <div class="card bg-danger p-3 col-12 col-md-6 col-sm-4 " style="width: 18rem;">
+                    <img src="images/design.jpg" class="card-img-top" alt="..." style="border-radius: 30%; width: 70%;">
+                    <div class="card-body text-white">
+                        <div class="icon-titre">
+                            <h5 class="card-title">Développement Web</h5>
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <p class="card-text text-center">Spécialistes du développement web, nous concevons des solutions
+                            sur-mesure, évolutives et optimisées pour répondre aux enjeux de votre entreprise.</p>
+                    </div>
+                    <button type="button" class="btn btn-outline-light">En savoir plus</button>
+                </div>
+                <div class="card bg-danger p-3 col-12 col-md-6 col-sm-4" style="width: 18rem;">
+                    <img src="images/design.jpg" class="card-img-top" alt="..." style="border-radius: 30%; width: 70%;">
+                    <div class="card-body text-white">
+                        <div class="icon-titre">
+                            <h5 class="card-title">Référencement</h5>
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <p class="card-text text-center">Nous optimisons votre visibilité sur Google grâce à des
+                            stratégies SEO efficaces, durables et adaptées à vos objectifs business.</p>
+                    </div>
+                    <button type="button" class="btn btn-outline-light">En savoir plus</button>
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+        <section class="carousel">
+            <div id="carouselExampleAutoplaying" class="carousel slide justify-content-center mt-5"
+                data-bs-ride="carousel" style="width: 50%;">
+
+                <div class="carousel-inner">
+
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active position-relative">
+                        <img src="images/personne-travaillant-html-sur-ordinateur.jpg" class="d-block w-100" alt="..."
+                            style="opacity: 0.5;">
+
+                        <div class="card position-absolute top-50 start-50 translate-middle" style="width: 18rem;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Laura P.</h5>
+                                <div class="mb-2 text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <i class="bi bi-star"></i>
+                                </div>
+                                <h6 class="card-subtitle mb-2 text-body-secondary">Il y a 3 jours</h6>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                                    Laborum, sequi animi. A aliquid voluptas minus, voluptatibus esse hic harum
+                                    nisi?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item position-relative">
+                        <img src="images/personne-travaillant-html-sur-ordinateur.jpg" class="d-block w-100" alt="..."
+                            style="opacity: 0.5;">
+
+                        <div class="card position-absolute top-50 start-50 translate-middle" style="width: 18rem;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Stéphan R.</h5>
+                                <div class="mb-2 text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                </div>
+                                <h6 class="card-subtitle mb-2 text-body-secondary">Il y a 1 semaine</h6>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                                    Laborum, sequi animi. A aliquid voluptas minus, voluptatibus esse hic harum
+                                    nisi?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item position-relative">
+                        <img src="images/personne-travaillant-html-sur-ordinateur.jpg" class="d-block w-100" alt="..."
+                            style="opacity: 0.5;">
+
+                        <div class="card position-absolute top-50 start-50 translate-middle" style="width: 18rem;">
+                            <div class="card-body p-4">
+                                <h5 class="card-title">Patrick J.</h5>
+                                <div class="mb-2 text-warning">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star"></i>
+                                </div>
+                                <h6 class="card-subtitle mb-2 text-body-secondary">Il y a 3 mois</h6>
+                                <p class="card-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                                    Laborum, sequi animi. A aliquid voluptas minus, voluptatibus esse hic harum
+                                    nisi?</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </section>
+        <section id="Contact" class="col-md-8 mx-auto p-4 mt-5">
+            <h2 class="text-center mb-3">Contact</h2>
+            <div class="mb-4">
+                <label for="validationCustom02" class="form-label">Nom</label>
+                <input type="text" class="form-control" id="validationCustom02" value="Dupond" required>
+                <div class="valid-feedback">
+                </div>
+                <div class="mb-4">
+                    <label for="exampleFormControlInput1" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="exampleFormControlInput1"
+                        placeholder="name@example.com">
+                </div>
+                <div class="mb-4 ">
+                    <label for="exampleFormControlTextarea1" class="form-label"></label>
+                    <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                    <div class="button text-center mt-3">
+                  <button type="button" class="btn btn-outline-danger">Envoyer</button>
+                </div>
+                </div>
+        </section>
+
+
+
+
+    </main>
+    <footer class="bg-dark text-white py-4 text-center">
+   <p>© 2025 WebNova - Tous droits réservés
+</p>
+<div class="icons g-3">
+<i class="bi bi-instagram"></i>
+<i class="bi bi-facebook"></i>
+<i class="bi bi-twitter-x"></i>
+</div>
+    </footer>
+    <!-- Bootstrap JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+        integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
